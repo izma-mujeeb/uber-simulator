@@ -75,7 +75,6 @@ abstract public class TMUberService implements Comparable<TMUberService>
   
   public boolean equals(Object other)
   {
-    // Fill in the code
     TMUberService otherA = (TMUberService) other; // cast the other object to a TMUberService object 
     if (this.type.equals(otherA.type) && this.user.equals(otherA.user)) { // check if the type and user are equal 
       return true;
